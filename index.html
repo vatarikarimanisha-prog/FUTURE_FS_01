@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Manisha Vatarikari</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home">Manisha Vatarikari</a>
+        <nav class="nav-menu" aria-label="Primary navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+          🌙
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Hi, I am Manisha Vatarikari</p>
+            <h1>Full Stack Web Developer - CSE Student</h1>
+            <p class="hero-text">
+              I'm a passionate fullstack developer and CSE student dedicated to building scalable, user-centric applications. I transform complex ideas into elegant solutions across web and mobile platforms.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#projects">View Projects</a>
+              <a class="button secondary" href="#contact">Contacts</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <img src="profile.jpg" alt="Profile photo" class="profile-image" />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section-panel">
+        <div class="container section-grid">
+          <div>
+            <p class="section-label">About me</p>
+            <h2>Manisha Vatarikari</h2>
+            <p>
+              I am a passionate Full Stack Web Developer and CSE student who transforms ideas into
+              polished digital products. My work emphasizes usability, performance,
+              and maintainable architecture across web and mobile experiences.
+            </p>
+            <p>
+              I enjoy collaborating with product teams, designing interfaces, and
+              shipping features that help businesses grow.
+            </p>
+          </div>
+          <div class="about-details">
+            <div>
+              <span>Name</span>
+              <strong>Manisha Vatarikari</strong>
+            </div>
+            <div>
+              <span>Role</span>
+              <strong>Full Stack Web Developer</strong>
+            </div>
+            <div>
+              <span>Education</span>
+              <strong>CSE Student</strong>
+            </div>
+            <div>
+              <span>Email</span>
+              <strong><a href="mailto:vatarikarimanisha@gmail.com">vatarikarimanisha@gmail.com</a></strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section-panel alternate-panel">
+        <div class="container">
+          <p class="section-label">Skills</p>
+          <h2>What I build with</h2>
+          <div class="skills-grid">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>React</span>
+            <span>Node.js</span> 
+            <span>Figma</span>
+            <span>GitHub</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section-panel">
+        <div class="container">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+            <div>
+              <p class="section-label">Featured work</p>
+              <h2>Projects that demonstrate results</h2>
+            </div>
+           </div>
+          <div class="projects-grid" id="projectsGrid">
+            <article class="project-card">
+              <h3>Talent Link: A Professional Freelancer Platform</h3>
+              <p>
+                Talent Link is a professional freelancer platform that connects clients and freelancers together.
+              </p>
+              <p class="project-meta">React · Node.js · REST API</p>
+            </article>
+            <article class="project-card">
+              <h3>Responsive Portfolio & Blog</h3>
+              <p>
+                A responsive portfolio and blog platform featuring optimized
+                performance and accessibility practices.
+              </p>
+              <p class="project-meta">Next.js · CSS animations · SEO</p>
+            </article>
+            <article class="project-card">
+              <h3>Analytics Dashboard & User Management System</h3>
+              <p>
+                A product dashboard with analytics, real-time updates, and user
+                management tools.
+              </p>
+              <p class="project-meta">TypeScript · Express · PostgreSQL</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    
+
+      <section id="services" class="section-panel alternate-panel">
+        <div class="container">
+          <p class="section-label">Services</p>
+          <h2>How I help businesses grow</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <h3>Web application development</h3>
+              <p>
+                Build fast, scalable front-end and back-end systems with modern
+                frameworks, responsive design, and production-ready deployment.
+              </p>
+              <p class="project-meta">React · Next.js · Node.js</p>
+            </article>
+            <article class="project-card">
+              <h3>UI / UX design and prototyping</h3>
+              <p>
+                Create intuitive interfaces, polished visual systems, and user
+                journeys that feel clear and engaging on every device.
+              </p>
+              <p class="project-meta">Figma · Accessibility · Interaction design</p>
+            </article>
+            <article class="project-card">
+              <h3>Technical Consulting & Architecture</h3>
+              <p>
+                Support product planning, architecture decisions, and engineering
+                roadmaps to help teams ship with confidence and scalability.
+              </p>
+              <p class="project-meta">Architecture · Performance · Roadmaps</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section-panel contact-panel">
+        <div class="container contact-grid">
+          <div>
+            <p class="section-label">Contact</p>
+            <h2>Let’s work together</h2>
+            <p>
+              Interested in collaborating on a new product, project, or role?
+              Drop me a message and I’ll reply as soon as possible.
+            </p>
+          </div>
+          <div class="contact-card">
+           <form class="contact-form" id="contactForm">
+  <div class="form-group">
+    <label for="email">Your Email</label>
+    <input
+      type="email"
+      id="email"
+      name="email"
+      required
+      placeholder="your@email.com"
+    />
+  </div>
+
+  <div class="form-group">
+    <label for="message">Message</label>
+    <textarea
+      id="message"
+      name="message"
+      rows="5"
+      required
+      placeholder="Enter your message here..."
+    ></textarea>
+  </div>
+
+  <button type="submit" class="button primary">Send Message</button>
+
+  <div id="successMessage" style="display:none; margin-top:15px;">
+    ✅ Message sent successfully!
+  </div>
+</form>
+        </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p></p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
