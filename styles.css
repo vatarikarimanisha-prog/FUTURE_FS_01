@@ -524,3 +524,21 @@ h2 {
     padding-top: 3rem;
   }
 }
+.resume-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.resume-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .resume-layout {
+    grid-template-columns: 1fr;
+  }
+}
